@@ -24,7 +24,7 @@ CREATE TABLE t_mato_elekanic_project_SQL_primary_final (
 
 
 
---- Otázka 1
+**Otázka 1**
 WITH vyvoj_miezd AS (
     SELECT 
         industry_name,
@@ -51,7 +51,7 @@ JOIN vyvoj_miezd vm
  AND a.payroll_year  = vm.payroll_year;
 
 
----Otázka 2
+**Otázka 2**
 WITH konečný_prehľad_množstva AS (
     SELECT 
         f.rok,
@@ -97,7 +97,7 @@ FROM výsledok
 ORDER BY poradie ASC;
 
 
---- Otázka 3
+**Otázka 3**
 
 WITH ceny_po_rokoch AS (
     SELECT
@@ -147,8 +147,8 @@ ORDER BY avg_yoy_growth ASC
 LIMIT 1;
 
 
---- Otázka 4
-WITH wage_year AS (
+**Otázka 4**
+WITH mzda_za_rok AS (
     SELECT 
         payroll_year, 
         AVG(trend_v_percentach) AS trend_miezd_pct
@@ -171,12 +171,12 @@ SELECT
         WHEN (f.trend_potravin_pct - w.trend_miezd_pct) > 10 THEN 'Áno (>10 %)'
         ELSE 'Nie'
     END AS vyssi_rast_potravin_o_10_pct
-FROM wage_year w
+FROM mzda_za_rok 
 JOIN food_year f ON w.payroll_year = f.year
 ORDER BY w.payroll_year ASC;
 
 
----Otázka 5
+**Otázka 5**
 WITH prehlad_rastu AS (
     SELECT 
         rhc.year, 
@@ -210,8 +210,8 @@ PRIMARY KEY (country, year)
 );
 
 
----Doplňujúci materiál makroekonomických ukazovateľov k ostatným štátom Európy
-WITH europe_data AS (
+**Doplňujúci materiál makroekonomických ukazovateľov k ostatným štátom Európy**
+WITH europske_data AS (
     SELECT
         c.country,
         c.continent,
@@ -225,9 +225,9 @@ WITH europe_data AS (
     WHERE c.continent = 'Europe'
       AND e.year BETWEEN 2006 AND 2018
 )
--- Finálny SELECT, ktorý z CTE vytiahne dáta
+**Finálny SELECT, ktorý z CTE vytiahne dáta**
 SELECT *
-FROM europe_data
+FROM europske_data
 ORDER BY country, year;
 
 
