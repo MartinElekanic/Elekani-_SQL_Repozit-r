@@ -17,3 +17,5 @@ Rôzne meny štátov, ktorých mestá som riešil, som upravil na euro a sumy pr
 Pri otázke pomeru eur na občana daného mesta, Najväčší pomer má Ženeva, najmenší(nulový), Batumi.
 Najväčšie investície išli do školstva v Hamburgu, do zdravotníctva v Petrohrade, najmenšie do zdravotníctva v Batumi.
 Ak sa pýtame na počet mladých, ktorí si môžu dovoliť podnájom alebo musia siahať po hypotéke, 
+Celkovo možno konštatovať, že zrealizované projekty mestám výrazne pomohli vo viacerých smeroch
+Najvyšší priemer v nájme z regiónov Európy má Južná a Severná Európa, najmenší Stredná a Východná Európa
